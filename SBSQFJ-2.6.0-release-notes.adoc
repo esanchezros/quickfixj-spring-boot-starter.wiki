@@ -1,4 +1,4 @@
-# General
+= Spring Boot Starter for QuickFIX/J 2.6.0 Release Notes
 
 This release contains improvements only:
 

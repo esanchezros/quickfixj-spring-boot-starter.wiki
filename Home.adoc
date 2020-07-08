@@ -1,0 +1,19 @@
+= Spring Boot Starter for QuickFIX/J Release Notes
+
+== Releases
+
+Current release:
+
+<<SBSQFJ-2.6.0-release-notes.adoc, Spring Boot Starter for QuickFIX/J 2.6.0 Release Notes>>
+
+Previous releases:
+
+<<SBSQFJ-2.5.2-release-notes.adoc, Spring Boot Starter for QuickFIX/J 2.5.2 release notes>>
+
+== Contributors
+
+Many thanks to all the people who have contributed to this project:
+
+* https://github.com/mballoni
+* https://github.com/bhanuhiteshi
+* https://github.com/chrjohn
