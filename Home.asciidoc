@@ -4,11 +4,11 @@
 
 Current release:
 
-<<SBSQFJ-2.6.0-release-notes, Spring Boot Starter for QuickFIX/J 2.6.0 Release Notes>>
+link:SBSQFJ-2.6.0-release-notes[Spring Boot Starter for QuickFIX/J 2.6.0 Release Notes]
 
 Previous releases:
 
-<<SBSQFJ-2.5.2-release-notes, Spring Boot Starter for QuickFIX/J 2.5.2 release notes>>
+link:SBSQFJ-2.5.2-release-notes[Spring Boot Starter for QuickFIX/J 2.5.2 release notes]
 
 == Contributors
 
