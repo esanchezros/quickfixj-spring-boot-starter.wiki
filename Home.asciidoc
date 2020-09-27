@@ -8,9 +8,9 @@ link:SBSQFJ-2.7.1-release-notes[Spring Boot Starter for QuickFIX/J 2.7.1 Release
 
 Previous releases:
 
-link:SBSQFJ-2.7.0-release-notes[Spring Boot Starter for QuickFIX/J 2.7.0 Release Notes]
-link:SBSQFJ-2.6.0-release-notes[Spring Boot Starter for QuickFIX/J 2.6.0 Release Notes]
-link:SBSQFJ-2.5.2-release-notes[Spring Boot Starter for QuickFIX/J 2.5.2 release notes]
+* link:SBSQFJ-2.7.0-release-notes[Spring Boot Starter for QuickFIX/J 2.7.0 Release Notes]
+* link:SBSQFJ-2.6.0-release-notes[Spring Boot Starter for QuickFIX/J 2.6.0 Release Notes]
+* link:SBSQFJ-2.5.2-release-notes[Spring Boot Starter for QuickFIX/J 2.5.2 release notes]
 
 == Contributors
 
