@@ -1,0 +1,5 @@
+= Spring Boot Starter for QuickFIX/J 2.7.1 Release Notes
+
+This release contains bug fixes only:
+
+* Add support for FIX50SP2 when sending messages with QuickFixJTemplate - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/58
