@@ -4,13 +4,16 @@
 
 Current release:
 
-link:SBSQFJ-2.7.1-release-notes[Spring Boot Starter for QuickFIX/J 2.7.1 Release Notes]
+link:SBSQFJ-2.8.2-release-notes.asciidoc[Spring Boot Starter for QuickFIX/J 2.8.2 Release Notes]
 
 Previous releases:
 
-* link:SBSQFJ-2.7.0-release-notes[Spring Boot Starter for QuickFIX/J 2.7.0 Release Notes]
-* link:SBSQFJ-2.6.0-release-notes[Spring Boot Starter for QuickFIX/J 2.6.0 Release Notes]
-* link:SBSQFJ-2.5.2-release-notes[Spring Boot Starter for QuickFIX/J 2.5.2 release notes]
+* link:SBSQFJ-2.8.1-release-notes.asciidoc[Spring Boot Starter for QuickFIX/J 2.8.1 Release Notes]
+* link:SBSQFJ-2.8.0-release-notes.asciidoc[Spring Boot Starter for QuickFIX/J 2.8.0 Release Notes]
+* link:SBSQFJ-2.7.1-release-notes.asciidoc[Spring Boot Starter for QuickFIX/J 2.7.1 Release Notes]
+* link:SBSQFJ-2.7.0-release-notes.asciidoc[Spring Boot Starter for QuickFIX/J 2.7.0 Release Notes]
+* link:SBSQFJ-2.6.0-release-notes.asciidoc[Spring Boot Starter for QuickFIX/J 2.6.0 Release Notes]
+* link:SBSQFJ-2.5.2-release-notes.asciidoc[Spring Boot Starter for QuickFIX/J 2.5.2 release notes]
 
 == Contributors
 
@@ -20,3 +23,4 @@ Many thanks to all the people who have contributed to this project:
 * https://github.com/bhanuhiteshi
 * https://github.com/chrjohn
 * https://github.com/raj75017
+* https://github.com/aniket0788
