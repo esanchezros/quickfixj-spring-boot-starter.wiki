@@ -1,0 +1,5 @@
+= Spring Boot Starter for QuickFIX/J 2.8.1 Release Notes
+
+This release contains enhancements only:
+
+* Allow ConnectorManager to forcibly disconnect sessions - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/62

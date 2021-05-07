@@ -1,0 +1,5 @@
+= Spring Boot Starter for QuickFIX/J 2.8.2 Release Notes
+
+This release contains enhancements only:
+
+* Removed additional mina-core dependency - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/64
