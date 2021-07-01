@@ -1,0 +1,6 @@
+= Spring Boot Starter for QuickFIX/J 2.9.0 Release Notes
+
+This release contains enhancements only:
+
+* Be able to autoconfigure an ExecutorFactory for the Initiator and Acceptor - https://github.com/esanchezros/quickfixj-spring-boot-starter/issues/69
+* Inject ResourceLoader into SessionSettingsLocator - https://github.com/esanchezros/quickfixj-spring-boot-starter/issues/70
