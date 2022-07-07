@@ -4,3 +4,5 @@ This release contains enhancements only:
 
 * Be able to autoconfigure an ExecutorFactory for the Initiator and Acceptor - https://github.com/esanchezros/quickfixj-spring-boot-starter/issues/69
 * Inject ResourceLoader into SessionSettingsLocator - https://github.com/esanchezros/quickfixj-spring-boot-starter/issues/70
+
+**Full Changelog**: https://github.com/esanchezros/quickfixj-spring-boot-starter/compare/2.8.3...2.9.0

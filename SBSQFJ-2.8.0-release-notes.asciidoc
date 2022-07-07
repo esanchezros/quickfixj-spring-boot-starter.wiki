@@ -3,3 +3,5 @@
 This release contains enhancements only:
 
 * Removed redundant QuickFixJTemplate bean configuration - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/60
+
+**Full Changelog**: https://github.com/esanchezros/quickfixj-spring-boot-starter/compare/2.7.1...2.8.0

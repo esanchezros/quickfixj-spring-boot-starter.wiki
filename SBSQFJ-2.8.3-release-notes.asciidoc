@@ -3,3 +3,5 @@
 This release contains enhancements only:
 
 * Removed additional mina-core dependency - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/64
+
+**Full Changelog**: https://github.com/esanchezros/quickfixj-spring-boot-starter/compare/2.8.1...2.8.3

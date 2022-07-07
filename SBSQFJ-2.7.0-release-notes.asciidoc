@@ -3,3 +3,5 @@
 This release contains improvements only:
 
 * Made message store and log factories configurable via application's config - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/55
+
+**Full Changelog**: https://github.com/esanchezros/quickfixj-spring-boot-starter/compare/2.6.0...2.7.0

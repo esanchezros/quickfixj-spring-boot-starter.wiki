@@ -3,3 +3,5 @@
 This release contains enhancements only:
 
 * Allow ConnectorManager to forcibly disconnect sessions - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/62
+
+**Full Changelog**: https://github.com/esanchezros/quickfixj-spring-boot-starter/compare/2.8.0...2.8.1

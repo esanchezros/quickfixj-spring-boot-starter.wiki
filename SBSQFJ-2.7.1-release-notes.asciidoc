@@ -3,3 +3,5 @@
 This release contains bug fixes only:
 
 * Add support for FIX50SP2 when sending messages with QuickFixJTemplate - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/58
+
+**Full Changelog**: https://github.com/esanchezros/quickfixj-spring-boot-starter/compare/2.7.0...2.7.1
