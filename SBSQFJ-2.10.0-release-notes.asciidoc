@@ -2,4 +2,6 @@
 
 This release contains enhancements only:
 
-* Updated quickfixj version to 2.3.0 - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/75
+* Updated quickfixj version to 2.3.0 by @esanchezros in https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/75
+
+**Full Changelog**: https://github.com/esanchezros/quickfixj-spring-boot-starter/compare/2.9.0...2.10.0

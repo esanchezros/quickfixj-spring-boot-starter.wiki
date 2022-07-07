@@ -2,7 +2,8 @@
 
 This release contains enhancements only:
 
-* Allow quickfixj config to be specified in spring properties - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/79
-* Add session status to health indicator - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/80
-* SessionSettingsLocatorTest Fails on master with Java 11 - https://github.com/esanchezros/quickfixj-spring-boot-starter/issues/82
-* fix for issue #82, unknown host exception reading filehttps://stackov - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/83
+* Allow quickfixj config to be specified in spring properties by @esanchezros in https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/79
+* Add session status to health indicator by @esanchezros in https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/80
+* fix for issue #82, unknown host exception reading file by @david-gibbs-ig in https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/83
+
+**Full Changelog**: https://github.com/esanchezros/quickfixj-spring-boot-starter/compare/2.10.1...2.11.0
