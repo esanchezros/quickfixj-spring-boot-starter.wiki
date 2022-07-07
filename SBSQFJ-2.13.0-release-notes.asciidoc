@@ -2,7 +2,11 @@
 
 This release contains enhancements only:
 
-* https://advisory.checkmarx.net/advisory/vulnerability/CVE-2021-42550/ - https://github.com/esanchezros/quickfixj-spring-boot-starter/issues/89
-* Upgrade spring-boot-starter-parent version - https://github.com/esanchezros/quickfixj-spring-boot-starter/issues/89
+* Fix: update quickfixj doc link by @jknight in https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/87
+* Update http://localhost:8080/actuator/quickfixjclient port to 8081 by @jknight in https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/88
+* Upgraded spring boot parent to 2.6.6 by @esanchezros in https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/91
+
+== New Contributors
+* @jknight made their first contribution in https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/87
 
 **Full Changelog**: https://github.com/esanchezros/quickfixj-spring-boot-starter/compare/2.12.0...2.13.0
