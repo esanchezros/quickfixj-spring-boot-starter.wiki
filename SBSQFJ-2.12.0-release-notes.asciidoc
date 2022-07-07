@@ -1,0 +1,5 @@
+= Spring Boot Starter for QuickFIX/J 2.12.0 Release Notes
+
+This release contains enhancements only:
+
+* Made QuickFixJSessionHealthIndicator to be enabled/disabled by configuration - https://github.com/esanchezros/quickfixj-spring-boot-starter/commit/6d065348cebc4d9ec50f34891825821ba919b307

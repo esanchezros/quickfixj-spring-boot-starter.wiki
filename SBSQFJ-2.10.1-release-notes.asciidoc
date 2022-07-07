@@ -1,0 +1,5 @@
+= Spring Boot Starter for QuickFIX/J 2.10.1 Release Notes
+
+This release contains enhancements only:
+
+* Updated version of QuickFixJ to 2.3.1 - https://github.com/esanchezros/quickfixj-spring-boot-starter/pull/77

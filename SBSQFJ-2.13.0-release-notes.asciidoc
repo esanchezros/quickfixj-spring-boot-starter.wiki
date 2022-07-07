@@ -1,0 +1,6 @@
+= Spring Boot Starter for QuickFIX/J 2.13.0 Release Notes
+
+This release contains enhancements only:
+
+* https://advisory.checkmarx.net/advisory/vulnerability/CVE-2021-42550/ - https://github.com/esanchezros/quickfixj-spring-boot-starter/issues/89
+* Upgrade spring-boot-starter-parent version - https://github.com/esanchezros/quickfixj-spring-boot-starter/issues/89
